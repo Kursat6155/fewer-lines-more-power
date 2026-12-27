@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Fewer lines, more power: Braess' paradox in a power grid as a browser game"
+type: software
+authors:
+  - family-names: "Deniz"
+    given-names: "Kürşat"
+version: 0.1.0
+date-released: 2026-12-27
+license: MIT
+repository-code: "https://github.com/Kursat6155/fewer-lines-more-power"
+url: "https://kursat6155.github.io/fewer-lines-more-power/"
