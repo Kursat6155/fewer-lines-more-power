@@ -125,8 +125,9 @@ function draft(random, cols, rows, cities) {
     }
   }
   nodes[at(0, int(0, rows - 1))].power = 1;
-  const right = Array.from({ length: rows }, (_, r) => at(cols - 1, r)).sort(() => random() - 0.5).slice(0, cities);
-  right.forEach((i) => { nodes[i].power = -1 / cities; });
+  // Not sort(() => random() - 0.5): engines sort differently, and the daily grid would differ.
+  const right = Array.from({ length: rows }, (_, r) => at(cols - 1, r));
+  for (let k = 0; k < cities; k += 1) nodes[right.splice(int(0, right.length - 1), 1)[0]].power = -1 / cities;
   return { nodes, lines };
 }
 
@@ -153,7 +154,7 @@ const TRIANGLE = {
   nodes: [{ x: 0, y: 1, power: 1 }, { x: 1, y: 0, power: 0 }, { x: 2, y: 1, power: -1 }],
   lines: [{ a: 0, b: 1, s: 1, cap: 100 }, { a: 1, b: 2, s: 1, cap: 100 }, { a: 0, b: 2, s: 1, cap: 40 }],
 };
-export const LEVELS = [null, [22, 3, 2, 1, false], [23, 3, 2, 2, false], [24, 4, 2, 1, true], [25, 3, 3, 2, true]];
+export const LEVELS = [null, [110, 3, 2, 1, true], [124, 3, 2, 2, true], [104, 4, 2, 1, true], [109, 3, 3, 2, true]];
 export function level(k) {
   if (LEVELS[k]) return puzzle(...LEVELS[k]);
   const top = best(TRIANGLE);

@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import {
@@ -70,7 +71,7 @@ test("the best combination lies between greedy climbing and free steering", () =
 test("one more line always lowers the losses, although it can lower the delivery", () => {
   const random = generator(2);
   let worse = 0;
-  for (let k = 0; k < 1500; k += 1) {
+  for (let k = 0; k < 6000; k += 1) {
     const g = grids[1 + (k % 4)];
     const mask = Math.floor(random() * (allOn(g) + 1)) | Math.floor(random() * (allOn(g) + 1));
     const more = mask | (1 << Math.floor(random() * g.lines.length));
@@ -80,6 +81,13 @@ test("one more line always lowers the losses, although it can lower the delivery
     if (deliver(g, more).power < deliver(g, mask).power - 1e-6) worse += 1;
   }
   assert.ok(worse > 50);
+});
+
+// The daily grid must not depend on the JavaScript engine. If this fails on one machine only,
+// something in the generator (such as a random sort) is not portable.
+test("grids are identical on every machine", () => {
+  const all = [1, 2, 3, 4].map(level).concat(["2027-01-01", "2027-06-30"].map(daily)).map((g) => [g.nodes, g.lines]);
+  assert.equal(createHash("sha256").update(JSON.stringify(all)).digest("hex").slice(0, 16), "120435d4406b6b93");
 });
 
 test("three weeks of daily grids are fair puzzles", () => {

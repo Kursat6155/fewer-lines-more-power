@@ -33,10 +33,10 @@ Switching a line changes all the $\varphi_l$ at once. That is why the effect of 
 | Grid | Lines | All on | Best next step, repeated | **Best combination** | Free steering |
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | 3 | 60.0 | 100.0 | 100.0 | 140.0 |
-| 2 | 9 | 46.7 | 70.0 | 80.0 | 90.0 |
-| 3 | 8 | 89.8 | 120.0 | 123.1 | 160.0 |
-| 4 | 12 | 41.9 | 90.0 | 96.7 | 130.0 |
-| 5 | 12 | 92.0 | 119.7 | 140.0 | 140.0 |
+| 2 | 9 | 42.8 | 60.7 | 110.0 | 160.0 |
+| 3 | 8 | 38.1 | 40.0 | 100.0 | 120.0 |
+| 4 | 11 | 67.3 | 80.0 | 130.0 | 160.0 |
+| 5 | 12 | 39.7 | 51.4 | 118.1 | 140.0 |
 
 (Values in MW.) The best combination was found by calculating every one of the $2^L$ cases for $L$ lines. That is a proof by exhaustion: slow, but complete, up to the rounding of ordinary computer arithmetic.
 

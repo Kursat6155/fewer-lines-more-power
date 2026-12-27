@@ -34,7 +34,7 @@ function begin(id, grid) {
   $("show").hidden = true;
   $("goal").textContent = id === 0
     ? "Tap a line to switch it off. Can you deliver more than 60 MW?"
-    : id === 1 ? "Always taking the best next step leads to a dead end here. Sometimes it has to get worse first."
+    : id === 1 ? "Always taking the best next step leads to a dead end here. A step that looks worse can be the right one."
       : id === "daily" ? `The same grid for everyone on ${date}.` : "Tap lines to switch them off and on. Deliver as much as possible.";
   draw();
 }

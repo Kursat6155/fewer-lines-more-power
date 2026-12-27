@@ -4,7 +4,7 @@ Switch off a power line and the grid can deliver **more**. In the first grid of 
 
 ### [▶ Play in your browser](https://kursat6155.github.io/fewer-lines-more-power/) (five grids, and a new one every day)
 
-[![Power lines are switched off one after another. The delivered power first falls, then rises far above the start.](docs/img/game.gif)](https://kursat6155.github.io/fewer-lines-more-power/)
+[![Power lines are switched off one after another. The delivered power falls or stalls at first and then rises far above the start.](docs/img/game.gif)](https://kursat6155.github.io/fewer-lines-more-power/)
 
 [![CI](https://github.com/Kursat6155/fewer-lines-more-power/actions/workflows/ci.yml/badge.svg)](https://github.com/Kursat6155/fewer-lines-more-power/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -18,7 +18,7 @@ This is Braess' paradox, first described for road traffic in 1968. In 2022 resea
 
 ## Three things to find out
 
-1. **Can the best next step be wrong?** Yes. In grids 2 to 5 it leads to a dead end, and you have to accept less power first.
+1. **Can the best next step be wrong?** Yes. In grids 2 to 5 it leads to a dead end. A step that looks worse can be the right one.
 2. **How good can it get?** The maximum shown is not a guess. The program calculates every combination, up to 8,192 of them.
 3. **What does the grid want?** It minimises something, just not what we care about. [The proof is five lines long](docs/PROOF.md#4-what-the-grid-optimises-instead).
 
