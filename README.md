@@ -1,6 +1,6 @@
-# Fewer lines, more power
+# Fewer Lines, More Power: Braess' Paradox on a Power Grid
 
-Switch off a power line and the grid can deliver **more**. In the first grid of this game it goes from 60 to 100 MW. Can you find the best combination?
+A browser game and checked JavaScript model of Braess' paradox in a small power grid.
 
 ### [▶ Play in your browser](https://kursat6155.github.io/fewer-lines-more-power/) (five grids, and a new one every day)
 
@@ -9,6 +9,8 @@ Switch off a power line and the grid can deliver **more**. In the first grid of 
 [![CI](https://github.com/Kursat6155/fewer-lines-more-power/actions/workflows/ci.yml/badge.svg)](https://github.com/Kursat6155/fewer-lines-more-power/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-blue.svg)
+
+Switch off a power line and the grid can deliver **more**. In the first grid of this game it goes from 60 to 100 MW. Can you find the best combination?
 
 ## Why does this happen?
 
@@ -58,7 +60,12 @@ The tests confirm both circuit laws in 2,000 random switchings, compare every ma
 - [guard-the-grid](https://github.com/Kursat6155/guard-the-grid): stop false meter readings that no alarm can see, at the lowest possible price
 - [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim): keep a power grid alive in a browser game on real grid physics
 - [lightest-bridge](https://github.com/Kursat6155/lightest-bridge): draw a bridge and compare it with the provably lightest one
-- [Eigenarium](https://eigenarium.com/en/): my free site with 48 live science simulations
+
+## Related simulations
+
+- [Pathfinding](https://eigenarium.com/en/sim/pathfinding/): how algorithms search networks for the best route.
+
+[Eigenarium](https://eigenarium.com/en/) is my free, open collection of interactive science simulations.
 
 ## Contribute
 
